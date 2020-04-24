@@ -48,4 +48,4 @@ ABC включает следующие основные понятия:
 
 ### Начальная модель
 
-
+![none](https://github.com/kasimovskiy/github.io/blob/master/idefjson.png)
