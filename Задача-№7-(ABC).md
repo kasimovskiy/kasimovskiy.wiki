@@ -47,5 +47,5 @@ ABC включает следующие основные понятия:
 ![none](https://github.com/kasimovskiy/github.io/blob/master/abcxyzPar.png)
 
 ### Начальная модель
-![none](https://github.com/kasimovskiy/github.io/blob/master/idefjson.png)
+
 
