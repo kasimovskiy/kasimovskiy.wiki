@@ -1,6 +1,6 @@
 ### Разработчики [ИДБ-16-05]:
 * [Анисимова Полина](https://github.com/anisimovap/anisimova) - дизайнер
-* [Морозов Виктор]() - тестировщик
+* Морозов Виктор - тестировщик
 * [Глазунов Николай](https://github.com/GlazunovN/gnd) - владелец продукта, аналитик
 * [Тараненко Андрей](https://github.com/kilzone007/tarantull-page) - архитектор, мастер
 * [Ларин Николай](https://nlarin.github.io/NLarin-page/) - тестировщик
